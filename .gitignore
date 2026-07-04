@@ -1,0 +1,28 @@
+# SocioloVerse — .gitignore
+# Lokale Konfiguration (nicht ins Repo)
+config.local.php
+.env
+
+# Logs
+*.log
+/tmp/
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+vendor/
+composer.lock
+
+# Uploads (User-generiert)
+uploads/*
