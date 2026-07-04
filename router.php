@@ -16,8 +16,21 @@ $request = rtrim($request, '/');
 $method = $_SERVER['REQUEST_METHOD'];
 
 // Statische Assets direkt ausliefern lassen (vom Dev-Server oder nginx)
-if (preg_match('/^\/(assets|uploads)\//', $request)) {
+if (preg_match('/^\/(assets|uploads|peer\/assets)\//', $request)) {
     return false; // PHP-Server: gibt Datei direkt aus
+}
+
+// Prompt Peer SPA (React) — alle /peer/* Anfragen an index.html
+if (strpos($request, '/peer') === 0) {
+    // Statische Dateien in /peer/ direkt ausliefern
+    $peer_file = __DIR__ . $request;
+    if (is_file($peer_file)) {
+        return false;
+    }
+    // SPA-Fallback: alles an index.html
+    readfile(__DIR__ . '/peer/index.html');
+    exit;
+}
 }
 
 // ============================================================
