@@ -12,8 +12,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['entry'])) {
 
 $entries = $db->query("SELECT * FROM bautafel ORDER BY created_at DESC LIMIT 50");
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Bautafel — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

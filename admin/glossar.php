@@ -48,8 +48,6 @@ if (isset($_GET['edit'])) {
 $terms = $db->query("SELECT * FROM glossary_terms ORDER BY category, sort_order, term_de");
 $categories = $db->query("SELECT DISTINCT category FROM glossary_terms ORDER BY category");
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Glossar — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

@@ -40,8 +40,6 @@ $ai_noon_days = $db->query("SELECT id, day_number, title_de, status FROM article
 
 $saved_day = $_GET['saved'] ?? null;
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>AI Noon — Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

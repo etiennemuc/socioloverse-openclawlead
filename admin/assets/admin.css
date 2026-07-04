@@ -1,0 +1,231 @@
+/* SocioloVerse — Admin Theme 2026 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: hsl(220, 30%, 6%);
+    color: hsl(210, 40%, 96%);
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+a { color: hsl(24, 82%, 50%); text-decoration: none; }
+a:hover { color: hsl(24, 82%, 55%); }
+
+h1 { font-size: 24px; font-weight: 600; margin-bottom: 16px; }
+h2 { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+/* Admin Header */
+.admin-header {
+    background: hsl(220, 30%, 10%);
+    border-bottom: 1px solid hsl(220, 20%, 18%);
+    padding: 12px 0;
+    margin-bottom: 32px;
+}
+.admin-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.admin-header .logo {
+    font-size: 18px; font-weight: 700;
+}
+.admin-header .logo span { color: hsl(24, 82%, 50%); }
+.admin-nav a {
+    margin-left: 16px;
+    font-size: 13px;
+    color: hsl(215, 20%, 60%);
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+.admin-nav a:hover { color: white; background: hsl(220, 30%, 15%); }
+
+/* Cards */
+.card {
+    background: hsl(220, 30%, 10%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-radius: 0.75rem;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 2px solid hsl(220, 20%, 18%);
+    color: hsl(215, 20%, 60%);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+}
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid hsl(220, 20%, 14%);
+}
+
+/* Forms */
+input[type="text"], input[type="email"], input[type="password"], input[type="url"],
+textarea, select {
+    width: 100%;
+    padding: 10px 14px;
+    background: hsl(220, 30%, 6%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-radius: 6px;
+    color: hsl(210, 40%, 96%);
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s;
+}
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: hsl(24, 82%, 50%);
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Inter', sans-serif;
+}
+.btn-primary { background: hsl(24, 82%, 50%); color: white; }
+.btn-primary:hover { background: hsl(24, 82%, 55%); }
+.btn-secondary { background: hsl(220, 30%, 15%); color: hsl(210, 40%, 96%); }
+.btn-secondary:hover { background: hsl(220, 30%, 20%); }
+.btn-danger { background: hsl(0, 84%, 60%); color: white; }
+.btn-sm { padding: 6px 14px; font-size: 12px; }
+
+/* Status badges */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.badge-published { background: hsl(174, 60%, 50%, 0.15); color: hsl(174, 60%, 50%); }
+.badge-draft { background: hsl(48, 96%, 60%, 0.15); color: hsl(48, 96%, 60%); }
+.badge-admin { background: hsl(24, 82%, 50%, 0.15); color: hsl(24, 82%, 50%); }
+
+/* Messages */
+.success { color: hsl(174, 60%, 50%); }
+.error { color: hsl(0, 84%, 60%); }
+
+/* Login */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.login-box {
+    background: hsl(220, 30%, 10%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-radius: 0.75rem;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+}
+.login-box h1 { text-align: center; margin-bottom: 24px; }
+.login-box label { display: block; font-size: 13px; margin-bottom: 6px; color: hsl(215, 20%, 60%); }
+.login-box input { margin-bottom: 16px; }
+.login-box .btn { width: 100%; padding: 12px; }
+
+/* Text editor */
+.editor-toolbar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    padding: 8px;
+    background: hsl(220, 30%, 8%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-radius: 6px 6px 0 0;
+}
+.editor-toolbar button {
+    padding: 4px 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    color: hsl(215, 20%, 60%);
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+.editor-toolbar button:hover {
+    background: hsl(220, 30%, 15%);
+    color: white;
+}
+.editor-area {
+    width: 100%;
+    min-height: 400px;
+    padding: 16px;
+    background: hsl(220, 30%, 6%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    color: hsl(210, 40%, 96%);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+}
+.tag-select {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+.tag-option {
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid hsl(220, 20%, 18%);
+    background: transparent;
+    color: hsl(215, 20%, 60%);
+    transition: all 0.2s;
+}
+.tag-option:hover, .tag-option.active {
+    border-color: hsl(24, 82%, 50%);
+    color: hsl(24, 82%, 50%);
+    background: hsl(24, 82%, 50%, 0.1);
+}
+
+/* Stats */
+.stat-card {
+    background: hsl(220, 30%, 10%);
+    border: 1px solid hsl(220, 20%, 18%);
+    border-radius: 0.75rem;
+    padding: 20px;
+    text-align: center;
+}
+.stat-card .number {
+    font-size: 32px;
+    font-weight: 700;
+    color: hsl(24, 82%, 50%);
+}
+.stat-card .label {
+    font-size: 13px;
+    color: hsl(215, 20%, 60%);
+    margin-top: 4px;
+}

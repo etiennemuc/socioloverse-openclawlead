@@ -5,8 +5,6 @@
 $db = @new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 $snapshots = $db->query("SELECT * FROM snapshots ORDER BY created_at DESC");
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Schnappschüsse — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

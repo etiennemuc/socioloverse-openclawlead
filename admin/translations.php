@@ -10,8 +10,6 @@ $jobs = $db->query("SELECT tj.*, a.title_de, a.slug, a.status as article_status,
                      ORDER BY tj.started_at DESC, a.updated_at DESC
                      LIMIT 50");
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Übersetzungen — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

@@ -28,8 +28,8 @@
                 <div class="footer-col">
                     <h4>Projekte</h4>
                     <ul>
-                        <li><a href="https://stud-life-cycle.com/">Studera ↗</a></li>
-                        <li><a href="https://method-mentor-hub.lovable.app">Research Companion ↗</a></li>
+                        <li><a href="https://stud-life-cycle.com/" target="_blank" rel="noopener">Studera ↗</a></li>
+                        <li><a href="/research">Forschungsbegleiter:in →</a></li>
                         <li><a href="https://prompt-socrates-scribe.lovable.app">Prompt Peer ↗</a></li>
                         <li><a href="https://psycholoverse.live">PsycholoVerse ↗</a></li>
                     </ul>

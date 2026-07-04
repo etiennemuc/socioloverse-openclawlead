@@ -50,8 +50,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 $saved = isset($_GET['saved']);
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title><?= $is_new ? 'Neuer Artikel' : 'Artikel bearbeiten' ?> — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>

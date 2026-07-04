@@ -1,61 +1,49 @@
 <?php
 /**
- * SocioloVerse — Admin-Panel Einstieg
- *
- * Wird vom Router bei /admin* aufgerufen.
- * Sub-Routing intern.
+ * SocioloVerse — Admin-Panel (Design 2026)
+ * Wird vom Router bei /admin* aufgerufen. Sub-Routing intern.
  */
 
 require_once __DIR__ . '/../config.php';
 
-// Prüfen ob DB da ist
+// DB prüfen
 $db = @new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
-
-// Wenn keine DB: Setup-Link anzeigen
 if ($db->connect_error) {
-    ?><!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>SocioloVerse — Setup</title>
-    <link rel="stylesheet" href="/assets/css/style.css"></head><body>
-    <div class="container" style="margin-top:80px;text-align:center">
-        <h1>⚡ Datenbank einrichten</h1>
-        <div class="setup-notice" style="text-align:left;max-width:600px;margin:32px auto">
-            <p>Führe folgenden Befehl aus:</p>
-            <pre>mysql -u root &lt; <?= BASE_PATH ?>data/schema.sql</pre>
-            <p>Dann lade die Seite neu.</p>
-        </div>
-    </div></body></html>
+    ?><!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Setup — SocioloVerse</title>
+    <link rel="stylesheet" href="/admin/assets/admin.css"></head><body class="login-page">
+    <div class="login-box"><h1>⚡ Setup</h1><pre style="background:#1a1f2d;padding:16px;border-radius:6px;font-size:13px">mysql -u root &lt; <?= BASE_PATH ?>data/schema.sql</pre></div></body></html>
     <?php exit;
 }
 
-// Einfaches Admin-Routing
+// Admin-Routing
 $request = $_SERVER['REQUEST_URI'];
 $path = parse_url($request, PHP_URL_PATH);
 $path = rtrim($path, '/');
 
-// Admin-Login (immer erreichbar)
-if ($path === '/admin' || $path === '/admin/login') {
+// Login (immer erreichbar)
+if ($path === '/admin/login' || $path === '/admin') {
     require __DIR__ . '/login.php';
     exit;
 }
 
-// Alles andere: Session prüfen
-if (empty($_SESSION['admin_id'])) {
+// Session-Prüfung für alle anderen Admin-Seiten
+require_once __DIR__ . '/../lib/auth.php';
+$admin_user = socio_current_user($db);
+if (!$admin_user || !in_array($admin_user['role'], ['admin', 'editor'])) {
     header('Location: /admin/login');
     exit;
 }
 
 // Sub-Routing
 switch (true) {
-    case $path === '/admin' || $path === '/admin/dashboard':
+    case $path === '/admin/dashboard':
         require __DIR__ . '/dashboard.php';
         break;
     case $path === '/admin/articles':
         require __DIR__ . '/articles.php';
         break;
-    case $path === '/admin/article-new':
-        require __DIR__ . '/article-edit.php';
-        break;
-    case preg_match('#^/admin/article-edit/(\d+)$#', $path, $m):
-        $_GET['id'] = $m[1];
+    case $path === '/admin/article-edit' || preg_match('#^/admin/article-edit(/(\d+))?$#', $path, $m):
+        if (!empty($m[2])) $_GET['id'] = $m[2];
         require __DIR__ . '/article-edit.php';
         break;
     case $path === '/admin/ai-noon':
@@ -80,5 +68,3 @@ switch (true) {
     default:
         require __DIR__ . '/dashboard.php';
 }
-
-$db->close();

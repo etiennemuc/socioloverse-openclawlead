@@ -4,8 +4,6 @@
  */
 $articles = $db->query("SELECT id, title_de, status, blogwelt, series, day_number, updated_at FROM articles ORDER BY updated_at DESC");
 ?>
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>Artikel — SocioloVerse Admin</title>
-<link rel="stylesheet" href="/assets/css/style.css"></head><body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <h2>📊 SocioloVerse</h2>
