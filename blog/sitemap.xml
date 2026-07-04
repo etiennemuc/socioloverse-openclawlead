@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://pflaum.ai/de</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pflaum.ai/de"/>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en"/>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- Leistungen -->
+  <url>
+    <loc>https://pflaum.ai/de/leistungen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/leistungen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/leistungen"/>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/leistungen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/leistungen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/leistungen"/>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Über mich -->
+  <url>
+    <loc>https://pflaum.ai/de/ueber-mich</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/ueber-mich"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/ueber-mich"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/ueber-mich</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/ueber-mich"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/ueber-mich"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://pflaum.ai/de/blog</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/blog"/>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/blog</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/blog"/>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+  <!-- International -->
+  <url>
+    <loc>https://pflaum.ai/de/international</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/international"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/international"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/international</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/international"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/international"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Bücher -->
+  <url>
+    <loc>https://pflaum.ai/de/buecher</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/buecher"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/buecher"/>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/buecher</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/buecher"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/buecher"/>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Trainer buchen -->
+  <url>
+    <loc>https://pflaum.ai/de/trainer</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/trainer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/trainer"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/trainer</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/trainer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/trainer"/>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Presse -->
+  <url>
+    <loc>https://pflaum.ai/de/presse</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/presse"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/presse"/>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Bezahlung -->
+  <url>
+    <loc>https://pflaum.ai/de/bezahlung</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Unterlagen Upload -->
+  <url>
+    <loc>https://pflaum.ai/de/unterlagen</loc>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Landing -->
+  <url>
+    <loc>https://pflaum.ai/de/landing</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/landing"/>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pflaum.ai/en/landing</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/landing"/>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Medienpaket -->
+  <url>
+    <loc>https://pflaum.ai/de/medienpaket</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflaum.ai/de/medienpaket"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflaum.ai/en/medienpaket"/>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Install App -->
+  <url>
+    <loc>https://pflaum.ai/de/install</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <!-- Legal pages -->
+  <url><loc>https://pflaum.ai/de/impressum</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://pflaum.ai/de/datenschutz</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://pflaum.ai/de/agb</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://pflaum.ai/de/disclaimer</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://pflaum.ai/de/cookie-policy</loc><priority>0.2</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://pflaum.ai/de/beratervertrag</loc><priority>0.2</priority><changefreq>yearly</changefreq></url>
+</urlset>

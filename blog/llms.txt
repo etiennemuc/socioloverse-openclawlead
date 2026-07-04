@@ -1,0 +1,35 @@
+# Pflaum.AI — Dr. Stephan Pflaum
+
+> Karriereberatung, Bewerbungscoaching und Training von Dr. Stephan Pflaum. Persönliche 1:1-Online-Beratung via Google Meet, Karriere-Fachbücher und KI-gestützte Tools für Studierende, Azubis und Young Professionals. Bilingual DE/EN unter /de und /en.
+
+Dr. Stephan Pflaum ist Karriereberater, Bewerbungscoach, Trainer & Referent und Springer-Autor. Über 250 persönliche Beratungen pro Jahr seit 2012. Standort: Haar bei München, Beratung weltweit online.
+
+## Beratung & Leistungen
+
+- [Leistungen](/de/leistungen): Übersicht aller Beratungsangebote inkl. Preise, Ablauf und FAQ.
+- [Über mich](/de/ueber-mich): Profil, Werdegang und Beratungsphilosophie von Dr. Stephan Pflaum.
+- [Trainer & Referent buchen](/de/trainer): Vorträge, Workshops und Trainings für Bildungsträger und Unternehmen.
+- [International Students](/de/international): Career consulting in English for international students in Germany.
+- [Unterlagen hochladen](/de/unterlagen): Sicherer Upload von CV, Anschreiben und Zeugnissen vor dem Beratungstermin.
+
+## Inhalte
+
+- [Karriere-Blog](/de/blog): Aktuelle Artikel zu Bewerbung, Karriere, KI im HR und Berufseinstieg.
+- [Karriere-Fachbücher](/de/buecher): Springer-Publikationen und weitere Fachliteratur von Dr. Stephan Pflaum.
+- [Presse & Medien](/de/presse): Pressestimmen, Interviews und Medienauftritte.
+- [Etienne.AI](/de/etienne): KI-Karriere-Avatar für Studium, Karriere und Berufseinstieg (≥16 Jahre, EU-AI-Act-konform).
+
+## English
+
+- [Home (EN)](/en): English homepage.
+- [Services (EN)](/en/leistungen): Career consulting services in English.
+- [About (EN)](/en/ueber-mich): About Dr. Stephan Pflaum.
+- [Blog (EN)](/en/blog): Career blog in English.
+
+## Optional
+
+- [Impressum](/de/impressum)
+- [Datenschutz](/de/datenschutz)
+- [AGB](/de/agb)
+- [Cookie-Policy](/de/cookie-policy)
+- [Disclaimer](/de/disclaimer)

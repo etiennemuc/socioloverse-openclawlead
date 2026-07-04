@@ -95,9 +95,7 @@ if (preg_match('#^/ai-noon/tag/(\d+)$#', $path, $m)) {
         <a href="/ai-noon">☀️ AI Noon</a>
         <a href="/ai-noon/tag/<?= min(365, $day_nr + 1) ?>">Tag <?= min(365, $day_nr + 1) ?> →</a>
     </div>
-</main>
-<footer class="site-footer"><p>CompuVerse · SocioloVerse.AI — <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></p></footer>
-</body></html>
+<?php require_once __DIR__ . "/lib/footer.php"; ?>
 <?php
     exit;
 }
@@ -242,7 +240,6 @@ $today_label = 'Tag ' . ((clone $project_start)->diff(new DateTime())->days + 1)
         
         <p style="text-align:center"><a href="/ai-noon/alle">→ Alle <?= $total_published ?> Einträge anzeigen</a></p>
     <?php endif; ?>
-</main>
-<footer class="site-footer"><p>CompuVerse · SocioloVerse.AI — <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></p></footer>
-</body></html>
+</div>
+<?php require_once __DIR__ . "/lib/footer.php"; ?>
 <?php
